@@ -1,11 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Example index.html</title>
-</head>
-
 <body>
     <h1>Hello, GameDev!</h1>
+    <script src="game/sdk.js"></script>
+    <script src="game/core.js"></script>
+    <script src="game/main.js"></script>
+    <script>
+        // Проверка
+        console.log('SDK:',    example_sdk({test: 1}));
+        console.log('Core:',   example_core({test: 2}));
+        console.log('Main:',   main({test: 3}));
+    </script>
 </body>
-</html>
